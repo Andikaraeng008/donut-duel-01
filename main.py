@@ -1,10 +1,12 @@
 """Donut Duel: resep donat lengkap dari 1 kg tepung protein tinggi.
-Menulis satu teks resep (881 karakter) ke /output/entry.txt."""
+Menulis satu teks resep (924 karakter) ke /output/entry.txt."""
 import os
 
-RECIPE = """Donat Empuk 1 Kg Tepung Protein Tinggi (hasil ±40 donat @50 g)
-Bahan: 1000 g tepung terigu protein tinggi, 100 g gula pasir, 11 g ragi instan, 4 kuning telur, 450 ml susu cair dingin, 100 g mentega, 10 g garam, minyak goreng secukupnya.
-Cara: 1. Campur tepung, gula, ragi, dan garam. 2. Tuang kuning telur dan susu dingin, uleni sampai setengah kalis. 3. Masukkan mentega, uleni sampai kalis elastis, tidak lengket di tangan, adonan tipis tidak sobek. 4. Tutup kain, diamkan 45-60 menit sampai mengembang 2x lipat. 5. Kempiskan, timbang @50 g, bulatkan, lubangi tengah, diamkan 20-30 menit sampai mengembang. 6. Tes suhu minyak: celupkan sumpit kayu, keluar gelembung halus berarti pas (170°C). Goreng api kecil 2-3 menit per sisi sampai kuning keemasan, balik sekali saja. 7. Tiriskan, taburi gula halus atau glaze. Hasil: empuk, berserat halus, gurih-manis seimbang, kulit mulus."""
+RECIPE = """1 kg High-Protein Flour Donuts (about 40 donuts, 50 g each)
+Ingredients: 1000 g high-protein flour, 100 g sugar, 11 g instant yeast, 4 egg yolks, 450 ml cold milk, 100 g butter, 10 g salt, oil for frying.
+Method: 1. Mix flour, sugar, yeast and salt. 2. Add yolks and cold milk, knead until half smooth. 3. Add butter, knead until smooth, elastic and not sticky (thin dough does not tear). 4. Cover and rest 45-60 min until doubled. 5. Punch down, weigh 50 g each, shape, make a hole, rest 20-30 min. 6. Fry on low heat at 170°C, 2-3 min per side until golden, flip once. 7. Drain on a wire rack.
+Toppings: 1) Powdered sugar. 2) Milk glaze: 80 g powdered sugar + 2 tbsp milk, stir thick, dip.
+Tips: 1) Keep oil at 170°C and do not crowd the pan so they stay not greasy. 2) Let them rise fully before frying. 3) Store in a closed container once cool to stay soft. Result: soft, fine crumb, balanced sweet-savory, smooth crust."""
 
 
 def main():
